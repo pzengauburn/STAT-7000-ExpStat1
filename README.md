@@ -18,4 +18,4 @@ Course materials for STAT 7000 Experimental Statistics I at Auburn University.
 ## Lab 
 
 1. Introduction to R programming: [lab-01.R](lab2027/lab-01.R), [solution](lab2027/lab-01-solution.R)
-2. Working with data frames [lab-02.R](lab2027/lab-02.R), [solution](lab2027/lab-02-solution.R)
+2. Working with data frames: [lab-02.R](lab2027/lab-02.R), [solution](lab2027/lab-02-solution.R)
