@@ -1,3 +1,21 @@
 # STAT 7000 Experimental Statistics I
 
 Course materials for STAT 7000 Experimental Statistics I at Auburn University.
+
+## Lecture 
+
+1. Introduction: [R2027](R2027/01-intro.R)
+2. Statistical inference for one variable: [R2027](R2027/02-basic.R)
+3. Comparing two populations
+4. One-way ANOVA
+5. Simple linear regression
+6. Single linear regression: more discussions
+7. Multiple linear regression
+8. Multiple linear regression: more discussions
+9. Statistical inference for categorical data
+10. Selected advanced models
+
+## Lab 
+
+1. Introduction to R programming: [lab2027](lab2027/lab-01.R), [solution](lab2027/lab-01-solution.R)
+2. Working with data frames [lab2027](lab2027/lab-02.R), [solution](lab2027/lab-02-solution.R)
