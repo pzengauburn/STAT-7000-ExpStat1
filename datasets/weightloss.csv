@@ -1,0 +1,21 @@
+loss,trt
+8,LowCalorie
+2,LowFat
+3,LowCarbo
+2,Control
+9,LowCalorie
+4,LowFat
+5,LowCarbo
+2,Control
+6, LowCalorie
+3, LowFat
+4, LowCarbo
+-1,Control
+7,LowCalorie
+5,LowFat
+2,LowCarbo
+0,Control
+3,LowCalorie
+1,LowFat
+3,LowCarbo
+3,Control

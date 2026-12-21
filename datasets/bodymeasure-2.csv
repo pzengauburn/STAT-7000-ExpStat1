@@ -1,0 +1,572 @@
+age,weight,height,race,marital,gender
+26,97.6,173,Mexican American,married,M
+28,79.4,163.4,Mexican American,never married,M
+26,103.9,162.7,Mexican American,married,F
+27,105.8,149.7,Non-Hispanic White,married,F
+30,51.2,164.1,Non-Hispanic White,married,F
+27,99.3,171.2,Non-Hispanic Black,never married,M
+27,114.9,181.3,Non-Hispanic Black,married,M
+26,40.2,140.3,Mexican American,living with partner,F
+25,61.4,154.9,Mexican American,married,F
+26,64.9,175.8,Non-Hispanic White,married,F
+28,78.2,175.3,Non-Hispanic Black,living with partner,M
+26,57,157.3,Non-Hispanic White,never married,F
+28,134.3,169.6,Non-Hispanic Black,never married,F
+25,86.3,178.6,Non-Hispanic White,married,M
+28,67.9,166.5,Non-Hispanic White,married,F
+27,69.9,165.5,Other Hispanic,never married,F
+29,87.8,164.4,Non-Hispanic White,never married,F
+30,125.8,186.2,Non-Hispanic Black,living with partner,M
+26,67.9,162,Non-Hispanic White,married,F
+29,94.1,174.5,Non-Hispanic White,married,M
+26,66.7,171,Other,never married,M
+27,59.8,161.5,Other Hispanic,never married,F
+27,66.8,182.6,Non-Hispanic White,married,M
+29,92.3,181.8,Other,separated,M
+25,67.5,172.9,Other Hispanic,never married,M
+30,86.2,167.6,Mexican American,never married,M
+30,54,162.4,Non-Hispanic White,married,F
+27,95.9,158.2,Non-Hispanic White,married,F
+25,88,182.5,Other Hispanic,never married,M
+28,109.9,176.6,Non-Hispanic Black,married,M
+29,73.8,165.7,Other,married,M
+28,69.9,166.9,Non-Hispanic White,married,F
+30,118.5,163.8,Non-Hispanic Black,married,F
+29,86.1,160.8,Non-Hispanic White,married,F
+27,67.3,161.3,Non-Hispanic White,never married,F
+29,97.6,178.9,Mexican American,married,M
+26,62.3,173.1,Non-Hispanic White,married,F
+26,84.8,187.6,Non-Hispanic White,living with partner,M
+30,73.7,184,Non-Hispanic White,living with partner,M
+27,74.1,171.1,Other,married,F
+29,59.7,165.1,Mexican American,living with partner,M
+25,102.4,159.1,Non-Hispanic White,married,F
+30,97.5,179.3,Non-Hispanic White,divorced,F
+29,72.2,159.8,Mexican American,separated,F
+29,72.7,172.8,Mexican American,never married,M
+28,129.1,174.5,Mexican American,living with partner,M
+28,70.4,148.1,Mexican American,living with partner,F
+25,75.7,179.6,Non-Hispanic White,married,M
+25,69.2,184.4,Non-Hispanic White,never married,M
+29,65.3,166.3,Non-Hispanic White,never married,M
+29,63.8,173.8,Non-Hispanic Black,separated,M
+29,84.3,167,Non-Hispanic White,married,F
+25,56.4,164.2,Non-Hispanic White,married,F
+28,116.9,189,Non-Hispanic White,married,M
+28,65.5,165.6,Non-Hispanic White,never married,F
+28,73.3,172.6,Mexican American,married,M
+28,106,163.7,Mexican American,married,M
+27,56.3,165.3,Other Hispanic,married,M
+28,110.6,173.1,Non-Hispanic Black,married,M
+30,72.7,183.6,Non-Hispanic White,never married,M
+30,108.1,179.8,Non-Hispanic White,married,M
+29,67.4,170.3,Mexican American,living with partner,M
+27,99,189.3,Non-Hispanic White,married,M
+29,91,159.1,Non-Hispanic White,living with partner,F
+30,87.3,178.4,Other,living with partner,M
+26,65.9,162.5,Non-Hispanic White,never married,F
+29,49.7,159,Mexican American,married,M
+25,63.7,162.5,Non-Hispanic White,living with partner,F
+25,70.8,168.2,Non-Hispanic White,divorced,F
+28,100.1,176.5,Non-Hispanic White,never married,F
+30,109.2,168.6,Non-Hispanic White,divorced,F
+29,73.8,167.7,Other,married,F
+28,112.2,152.7,Non-Hispanic White,living with partner,F
+25,129.9,172.8,Non-Hispanic Black,never married,M
+26,87.8,172.4,Non-Hispanic Black,never married,F
+29,48.1,158.8,Non-Hispanic White,married,F
+30,81.2,163.2,Non-Hispanic White,divorced,F
+27,71.8,167.7,Other,never married,F
+28,118.2,187.3,Non-Hispanic White,never married,M
+28,65.5,171.1,Other,married,F
+27,91.2,179.3,Non-Hispanic White,never married,M
+29,63.5,158.7,Mexican American,living with partner,F
+26,103.8,183.3,Non-Hispanic White,never married,M
+29,96.8,168.1,Other,married,F
+28,48.3,159.8,Non-Hispanic White,never married,F
+27,54.7,155.6,Non-Hispanic White,married,F
+26,67.9,173.1,Non-Hispanic White,never married,F
+26,62.1,163.2,Other,never married,M
+30,72.5,169.8,Other Hispanic,married,M
+27,95,177.1,Non-Hispanic White,never married,M
+28,57.8,162.8,Non-Hispanic Black,never married,F
+30,63.2,165.8,Non-Hispanic White,separated,F
+29,117.6,173.5,Mexican American,married,M
+30,91.1,164.8,Mexican American,married,F
+26,137.1,170.6,Non-Hispanic White,married,F
+30,71,170.4,Non-Hispanic White,married,F
+27,72.2,165,Other Hispanic,living with partner,M
+25,64.2,165,Other Hispanic,living with partner,M
+25,51,157.2,Other,never married,M
+27,54.2,158.9,Mexican American,married,F
+27,83.8,180.6,Non-Hispanic White,living with partner,F
+25,74.2,176.4,Mexican American,married,M
+25,63.9,179.9,Non-Hispanic White,living with partner,M
+25,60,165.7,Non-Hispanic White,never married,M
+28,68.1,169.1,Non-Hispanic White,divorced,F
+27,55.1,158.5,Non-Hispanic Black,married,F
+25,64.5,175.6,Non-Hispanic White,living with partner,M
+25,89.9,152.9,Mexican American,married,F
+28,101.1,169.9,Non-Hispanic Black,married,F
+30,75.9,156.1,Mexican American,never married,F
+30,73.6,160.1,Non-Hispanic Black,living with partner,F
+28,77.6,159.6,Non-Hispanic Black,living with partner,F
+30,105.1,180.4,Non-Hispanic White,married,M
+28,139.8,168.1,Non-Hispanic Black,never married,F
+27,79.7,167.8,Non-Hispanic White,married,F
+26,64,175.8,Non-Hispanic White,married,F
+30,57.3,166.1,Non-Hispanic White,divorced,M
+27,57.7,157,Non-Hispanic White,never married,F
+26,73.9,167.5,Non-Hispanic Black,never married,F
+25,83.4,163.7,Mexican American,married,M
+30,96.4,152.7,Non-Hispanic Black,married,F
+28,109.6,176.5,Non-Hispanic Black,never married,M
+26,55.7,168.3,Other Hispanic,living with partner,M
+30,72.7,153.6,Mexican American,never married,F
+27,66.6,140.9,Mexican American,living with partner,F
+30,83.2,186.2,Non-Hispanic Black,separated,M
+26,57.4,158.7,Other,never married,F
+26,62.5,168.4,Non-Hispanic Black,never married,M
+27,61.9,167.8,Non-Hispanic Black,never married,F
+28,140.8,185.1,Mexican American,married,M
+28,61.3,169.1,Non-Hispanic White,married,F
+29,53.3,178.5,Non-Hispanic White,never married,M
+30,80,163,Non-Hispanic Black,never married,F
+29,53.2,162.1,Non-Hispanic White,never married,F
+27,66.2,169.1,Non-Hispanic White,married,F
+30,108.5,181.3,Mexican American,married,M
+26,78.8,165.8,Non-Hispanic White,never married,F
+29,95.4,173.1,Other Hispanic,divorced,M
+29,95.6,170.6,Other,married,M
+28,81.3,171,Mexican American,married,M
+28,56.7,163.2,Mexican American,never married,M
+25,107.2,174,Non-Hispanic Black,married,M
+27,79.7,180.1,Non-Hispanic White,living with partner,M
+28,88.6,160.9,Mexican American,never married,F
+28,89.6,170.7,Non-Hispanic Black,divorced,F
+29,86,174.4,Non-Hispanic White,married,F
+29,70.4,170.9,Mexican American,married,M
+25,92.2,169.7,Mexican American,married,M
+30,121.2,184.6,Mexican American,never married,M
+28,58.6,175.2,Non-Hispanic White,never married,M
+28,71,187.6,Non-Hispanic White,living with partner,M
+26,52.4,165.9,Other,living with partner,F
+27,56.9,178.2,Non-Hispanic White,married,M
+27,59.2,156.5,Mexican American,married,F
+27,48.5,157.3,Non-Hispanic Black,never married,F
+29,110.8,185.7,Mexican American,married,M
+28,79.4,172.7,Non-Hispanic White,married,F
+29,73.1,185,Other Hispanic,never married,M
+28,78.5,166.9,Non-Hispanic White,married,F
+28,67,157.3,Mexican American,married,F
+28,103,169.2,Non-Hispanic Black,never married,M
+27,70.3,166.6,Non-Hispanic White,never married,F
+27,57.1,164.2,Non-Hispanic White,separated,F
+28,58.8,156.6,Mexican American,living with partner,F
+30,96.3,178.6,Non-Hispanic Black,divorced,M
+26,80.7,182.8,Non-Hispanic White,married,M
+29,91.1,183.8,Non-Hispanic White,married,M
+27,51.2,156.7,Other Hispanic,never married,F
+30,126,186.7,Non-Hispanic Black,living with partner,M
+29,75.6,170.2,Non-Hispanic White,living with partner,M
+28,94.1,156.2,Non-Hispanic Black,never married,F
+29,68.7,179.1,Non-Hispanic White,never married,M
+25,86.8,164.7,Non-Hispanic Black,living with partner,F
+27,90.7,177.4,Non-Hispanic White,married,M
+30,61.5,160.2,Non-Hispanic White,living with partner,F
+27,72.5,153.8,Other Hispanic,never married,F
+29,53.1,158,Mexican American,never married,F
+25,71.1,180,Other Hispanic,never married,M
+26,64.1,174.1,Other Hispanic,divorced,F
+28,65.4,176.7,Mexican American,living with partner,M
+27,63.1,157.6,Mexican American,living with partner,F
+26,82.5,174.1,Non-Hispanic White,never married,M
+29,93.9,175.5,Non-Hispanic Black,living with partner,M
+26,56.2,161.8,Other Hispanic,never married,F
+26,85.7,170.5,Other Hispanic,married,M
+28,62.6,180.4,Non-Hispanic White,married,M
+26,82.8,162.8,Other,married,F
+25,147.2,167.7,Non-Hispanic Black,never married,F
+26,70.8,160,Mexican American,never married,F
+28,81.9,163.6,Non-Hispanic Black,married,M
+30,88.5,174,Non-Hispanic White,married,M
+28,68.1,150.2,Mexican American,married,F
+28,77.4,171.4,Non-Hispanic White,never married,M
+25,119,171.1,Mexican American,never married,M
+30,58.7,168.6,Non-Hispanic White,married,F
+29,51.1,155.8,Other,married,F
+25,123.4,167.1,Non-Hispanic White,married,F
+29,46.6,145.3,Mexican American,separated,F
+27,65.1,167.7,Non-Hispanic White,never married,F
+29,52,159.9,Non-Hispanic White,living with partner,F
+26,64,158.7,Mexican American,living with partner,F
+29,62.2,175,Non-Hispanic White,married,M
+27,81.8,180.3,Other,never married,M
+25,98.8,186.2,Non-Hispanic White,married,M
+30,77.8,158.6,Non-Hispanic White,divorced,F
+29,80.2,178.2,Non-Hispanic Black,never married,M
+28,89.3,164.5,Non-Hispanic Black,never married,F
+25,55.1,162,Non-Hispanic White,never married,F
+30,69.4,177.3,Non-Hispanic White,widowed,F
+29,110.6,182.5,Non-Hispanic White,divorced,M
+29,64.3,166.2,Non-Hispanic White,married,F
+30,73.3,168.3,Mexican American,married,F
+25,43.2,152.4,Non-Hispanic White,never married,F
+26,71.4,157.8,Mexican American,married,F
+26,101.7,189.1,Non-Hispanic White,living with partner,M
+25,47.3,151.6,Other Hispanic,married,F
+27,115.9,180.3,Other Hispanic,never married,M
+30,90.9,175.5,Non-Hispanic White,married,M
+29,61.1,166.1,Non-Hispanic White,married,F
+28,86.6,154.6,Mexican American,living with partner,F
+28,52.5,167.1,Non-Hispanic Black,living with partner,M
+27,83.7,171.6,Other Hispanic,living with partner,F
+25,48.2,153.5,Non-Hispanic White,never married,F
+29,63.4,160.4,Non-Hispanic Black,living with partner,F
+29,73.1,165.6,Other Hispanic,married,F
+28,74.3,156.7,Non-Hispanic White,never married,F
+30,116.5,185.4,Non-Hispanic Black,divorced,M
+25,97.6,172.2,Non-Hispanic Black,living with partner,M
+25,71.5,168.2,Mexican American,living with partner,M
+27,98.4,167.1,Mexican American,married,F
+29,79.9,157.1,Non-Hispanic White,married,F
+30,90.7,166,Other Hispanic,married,M
+25,90.8,184.1,Non-Hispanic White,living with partner,M
+28,95.3,179.6,Other Hispanic,living with partner,M
+27,56.5,152.6,Non-Hispanic White,divorced,F
+26,49,156.6,Other Hispanic,married,F
+30,81.3,176.5,Non-Hispanic White,living with partner,M
+26,82.1,175.6,Other Hispanic,never married,M
+28,111.9,172.7,Mexican American,married,M
+28,84.7,172.5,Non-Hispanic White,never married,M
+26,69.1,174.2,Non-Hispanic White,never married,M
+25,47.5,159.4,Non-Hispanic White,never married,F
+26,64.3,178.8,Non-Hispanic White,separated,M
+27,102.8,165.7,Non-Hispanic White,married,F
+27,71.7,173.4,Mexican American,living with partner,M
+30,195.3,165.5,Other Hispanic,never married,F
+27,101.7,181.8,Non-Hispanic White,married,M
+30,64.1,152.4,Non-Hispanic White,never married,F
+29,81.2,163.8,Other Hispanic,separated,M
+29,74.1,157.3,Other Hispanic,married,F
+25,76.4,154.9,Other,never married,F
+26,92.1,168,Non-Hispanic White,never married,F
+25,53.1,149.6,Other Hispanic,living with partner,F
+28,61,161.8,Non-Hispanic White,married,F
+27,57.2,174.8,Non-Hispanic White,married,F
+28,69.9,182.1,Mexican American,married,M
+25,115.4,159,Mexican American,never married,F
+29,72.1,173.2,Non-Hispanic Black,never married,M
+27,70,161.2,Non-Hispanic White,living with partner,F
+30,86.1,181.3,Non-Hispanic Black,married,M
+25,140.3,171.7,Non-Hispanic Black,living with partner,F
+30,70.9,171,Non-Hispanic White,married,F
+28,74.1,188.9,Non-Hispanic White,never married,M
+28,56.3,162.8,Non-Hispanic White,divorced,F
+30,84.8,154.9,Mexican American,married,F
+27,119.7,168.8,Non-Hispanic White,never married,F
+27,70.3,168.1,Non-Hispanic White,never married,F
+25,63.3,179.4,Non-Hispanic Black,married,M
+25,123.2,174.4,Non-Hispanic Black,living with partner,F
+26,80.8,183.3,Non-Hispanic Black,living with partner,M
+29,116.9,185.8,Other,never married,M
+30,57.1,157.2,Other Hispanic,married,F
+29,95.7,166.9,Non-Hispanic Black,never married,F
+25,56.7,169.7,Non-Hispanic White,never married,F
+27,98.6,169.8,Non-Hispanic Black,never married,F
+28,74.1,158.2,Mexican American,married,F
+27,65,163.4,Non-Hispanic White,married,F
+29,104.6,162.2,Mexican American,married,F
+26,132.6,180.2,Non-Hispanic White,married,M
+26,95.5,170.6,Non-Hispanic White,living with partner,F
+26,74,161,Mexican American,never married,F
+27,73,175,Mexican American,living with partner,F
+26,118.4,172.7,Non-Hispanic White,living with partner,F
+28,69.9,168.8,Non-Hispanic White,married,F
+25,122.9,172,Mexican American,married,M
+30,81.8,186.8,Non-Hispanic White,living with partner,M
+27,65.3,176.6,Non-Hispanic White,married,F
+30,75.4,178.2,Other Hispanic,never married,M
+28,77.5,155,Non-Hispanic Black,never married,F
+27,41.7,151.7,Non-Hispanic Black,never married,F
+29,75.7,164.9,Non-Hispanic White,married,F
+28,79.9,168.9,Other Hispanic,never married,M
+27,71.5,159.4,Non-Hispanic Black,living with partner,F
+29,78.9,166.5,Non-Hispanic Black,never married,F
+25,110.8,165.2,Non-Hispanic Black,living with partner,F
+27,69.7,176,Non-Hispanic White,never married,M
+30,98.6,173.5,Non-Hispanic White,never married,F
+25,66,161.3,Non-Hispanic White,married,F
+29,93.1,159.7,Mexican American,married,M
+29,103.1,173.3,Other,married,M
+28,75.6,174.3,Non-Hispanic White,living with partner,F
+29,98.3,183.6,Non-Hispanic Black,married,M
+29,60.6,171.4,Mexican American,married,F
+29,114.9,158,Non-Hispanic Black,never married,F
+30,88.2,179.4,Non-Hispanic Black,living with partner,M
+30,79.1,170,Mexican American,married,M
+30,78.3,166.6,Non-Hispanic White,married,M
+29,68.9,169.7,Non-Hispanic Black,living with partner,M
+28,71.7,164.1,Mexican American,never married,M
+25,55.9,152.3,Non-Hispanic White,married,F
+28,91.7,185.3,Non-Hispanic White,married,M
+28,53.2,164.2,Non-Hispanic White,married,F
+30,61.5,155.3,Mexican American,married,F
+28,54,151,Other Hispanic,living with partner,F
+26,92.6,165.8,Mexican American,never married,M
+26,99.4,183.4,Non-Hispanic White,married,M
+29,87.7,164.3,Non-Hispanic Black,married,F
+29,99.3,161.2,Mexican American,married,F
+26,86,159.5,Non-Hispanic Black,never married,F
+27,66.8,165.7,Non-Hispanic White,living with partner,F
+30,89.7,172.7,Non-Hispanic White,never married,M
+26,146.9,178.2,Non-Hispanic White,living with partner,M
+28,85.1,164.3,Non-Hispanic White,living with partner,F
+28,73,187,Non-Hispanic White,married,M
+30,86.8,174.8,Non-Hispanic Black,separated,M
+27,65.6,156.7,Mexican American,married,F
+28,109.6,172.6,Mexican American,married,M
+26,71.6,159.3,Non-Hispanic White,married,F
+25,95.9,167.3,Non-Hispanic Black,never married,F
+25,67.2,172.1,Non-Hispanic White,living with partner,M
+26,68.3,163.1,Non-Hispanic White,married,F
+30,154.5,168.3,Non-Hispanic White,married,F
+27,112,181.3,Non-Hispanic White,never married,M
+30,100.1,161,Non-Hispanic Black,living with partner,F
+26,70.6,161.1,Non-Hispanic White,living with partner,F
+29,78.8,173.7,Other,never married,M
+30,51.6,152,Mexican American,married,F
+29,73.2,165.2,Non-Hispanic White,divorced,F
+30,87.4,175.3,Non-Hispanic Black,living with partner,M
+28,41.4,163.5,Non-Hispanic White,married,F
+26,58.9,161.7,Other,never married,F
+30,114.3,166.4,Other Hispanic,never married,F
+30,101.2,178.5,Mexican American,never married,M
+25,67.3,163.5,Non-Hispanic White,never married,F
+26,82.7,185.3,Non-Hispanic White,never married,M
+26,81.7,177.8,Non-Hispanic White,never married,M
+29,53.5,159,Other,living with partner,F
+25,72,170.9,Non-Hispanic White,married,M
+28,99.2,173,Other Hispanic,married,M
+28,66,171.3,Non-Hispanic White,married,F
+27,61.4,158.1,Non-Hispanic White,never married,F
+28,76.9,171.5,Mexican American,never married,F
+30,77.3,171.7,Non-Hispanic White,divorced,M
+26,61.7,153.2,Other,married,F
+30,55.6,156,Non-Hispanic Black,never married,F
+25,101,175.1,Non-Hispanic White,living with partner,F
+30,85.8,173.2,Non-Hispanic White,living with partner,M
+27,90.5,149.4,Other Hispanic,never married,F
+29,99.4,166.6,Non-Hispanic White,married,F
+29,76.5,183.2,Non-Hispanic White,married,M
+28,121.8,191.5,Non-Hispanic White,married,M
+26,83.9,172.7,Mexican American,living with partner,M
+30,59.8,171.8,Non-Hispanic White,never married,F
+27,89.2,157.7,Mexican American,married,F
+28,100.8,169.7,Non-Hispanic Black,married,M
+30,83.6,181,Non-Hispanic White,never married,M
+29,64.5,161.1,Mexican American,living with partner,F
+25,124.1,181.1,Non-Hispanic Black,never married,M
+25,75.8,155,Mexican American,living with partner,F
+25,46.9,158.3,Other,never married,F
+28,112.3,185.3,Non-Hispanic Black,married,M
+30,72.8,167.5,Non-Hispanic White,divorced,F
+30,70.4,174,Non-Hispanic White,married,M
+26,65.1,167.7,Other Hispanic,never married,M
+28,128,175,Non-Hispanic Black,never married,M
+27,100.6,185.8,Non-Hispanic White,married,M
+25,108.1,161.4,Mexican American,never married,F
+29,82.3,163.9,Non-Hispanic Black,married,F
+27,78.2,176.3,Other,married,M
+30,48.4,163.9,Non-Hispanic White,never married,F
+25,112.2,162.7,Other,living with partner,F
+25,110,177.8,Non-Hispanic White,married,M
+25,79.2,154.4,Mexican American,never married,F
+25,87.1,159,Mexican American,never married,F
+29,68.5,168.9,Non-Hispanic Black,married,M
+27,90.3,174.8,Other,never married,M
+29,87.3,170.2,Non-Hispanic Black,never married,F
+25,83.1,154.8,Non-Hispanic Black,never married,F
+30,120.8,185.3,Non-Hispanic White,never married,M
+26,87.2,171.3,Non-Hispanic Black,never married,M
+30,56.4,149.5,Mexican American,married,F
+28,94.2,177.1,Non-Hispanic Black,living with partner,M
+28,52.8,156.4,Non-Hispanic White,married,F
+29,134.3,166.1,Non-Hispanic Black,never married,M
+29,89.8,173.5,Non-Hispanic Black,never married,M
+30,81.3,168.7,Non-Hispanic White,married,M
+25,98.8,155.6,Non-Hispanic White,never married,F
+26,105.1,175,Non-Hispanic White,never married,M
+29,100.1,157.8,Non-Hispanic Black,married,F
+27,86.8,164.5,Mexican American,never married,M
+26,91.8,178.6,Mexican American,never married,M
+28,90.4,179,Mexican American,never married,M
+26,70.3,164,Non-Hispanic Black,never married,F
+29,109.4,180.9,Non-Hispanic White,never married,M
+25,64.5,157.4,Non-Hispanic White,divorced,F
+28,60.1,161.3,Mexican American,married,F
+28,85.7,180.4,Non-Hispanic White,married,M
+28,90.7,156.9,Non-Hispanic White,divorced,F
+26,99.1,167.7,Non-Hispanic Black,never married,F
+28,83.6,175.9,Non-Hispanic Black,never married,M
+25,92.3,176.3,Other Hispanic,living with partner,M
+30,71.8,162.5,Mexican American,never married,M
+29,90.3,173.9,Mexican American,living with partner,M
+26,54.6,168.5,Non-Hispanic White,married,M
+25,48.7,148.2,Other Hispanic,married,F
+30,50.1,165.2,Non-Hispanic Black,never married,M
+30,71.4,160.3,Non-Hispanic White,divorced,F
+30,71.7,177.4,Non-Hispanic White,never married,M
+25,80.6,158.8,Mexican American,never married,F
+29,75,171.2,Non-Hispanic White,living with partner,F
+30,99.2,183.3,Non-Hispanic Black,never married,M
+26,68.3,175.1,Other,living with partner,M
+26,94.6,173.9,Non-Hispanic White,never married,M
+27,56.7,166,Other,married,F
+25,52.1,153.9,Other,never married,F
+30,88,166.8,Other Hispanic,never married,F
+28,111.3,164.8,Mexican American,living with partner,F
+28,83.1,168.7,Non-Hispanic Black,never married,F
+27,93.1,177.1,Non-Hispanic White,married,M
+25,105.4,174,Other Hispanic,married,M
+28,59,156.4,Non-Hispanic White,never married,F
+25,66.3,175.9,Non-Hispanic Black,never married,M
+27,146.6,164.3,Mexican American,living with partner,F
+26,85.7,155.3,Other Hispanic,divorced,F
+28,76.2,166.2,Non-Hispanic White,living with partner,F
+28,77,172.3,Other Hispanic,never married,M
+25,72.6,176.4,Non-Hispanic White,married,M
+28,75.8,172.3,Other,never married,M
+26,103,179.9,Non-Hispanic Black,never married,M
+29,99.8,189.5,Non-Hispanic White,married,M
+26,78,164.3,Non-Hispanic Black,never married,M
+26,81.3,165.5,Non-Hispanic White,never married,F
+28,80.7,177.8,Non-Hispanic White,never married,M
+28,74.8,172,Non-Hispanic White,married,M
+29,71.7,172.2,Non-Hispanic Black,married,F
+30,95,161.8,Non-Hispanic White,living with partner,F
+29,76,167.6,Mexican American,never married,F
+29,57.7,157.1,Other Hispanic,living with partner,F
+28,74.3,188.5,Non-Hispanic White,never married,M
+28,58.2,163.9,Non-Hispanic White,married,F
+30,58.3,161.8,Other Hispanic,living with partner,F
+26,64.7,160.4,Other Hispanic,living with partner,F
+30,74.1,161.5,Other Hispanic,divorced,F
+29,92.7,170.7,Non-Hispanic White,never married,M
+30,59.6,153.5,Mexican American,married,F
+28,71.8,159.4,Non-Hispanic White,married,F
+30,88.3,176.1,Non-Hispanic White,married,M
+29,38.7,155.4,Non-Hispanic White,living with partner,F
+26,69,162.1,Other,never married,F
+29,78.8,168.6,Non-Hispanic White,living with partner,M
+30,47.8,149.4,Mexican American,married,F
+29,96.1,178.3,Non-Hispanic White,married,M
+28,84.9,174.1,Other Hispanic,living with partner,M
+26,63.1,176.2,Mexican American,married,M
+28,124.4,195,Mexican American,never married,M
+25,101.8,163.3,Non-Hispanic Black,never married,F
+29,55.4,172.8,Non-Hispanic White,never married,M
+25,85.5,186,Non-Hispanic White,married,M
+27,93.8,158.8,Non-Hispanic White,married,F
+27,83.6,161.9,Non-Hispanic Black,never married,F
+28,97.5,166.5,Non-Hispanic Black,married,M
+25,76.2,166.2,Non-Hispanic White,never married,F
+30,107.3,163.5,Non-Hispanic Black,never married,F
+26,76.7,179.5,Non-Hispanic White,married,M
+25,53.8,160.8,Non-Hispanic White,living with partner,F
+30,72.5,155.4,Mexican American,living with partner,F
+28,93.2,186.6,Non-Hispanic White,living with partner,M
+28,75.5,161.7,Non-Hispanic Black,married,F
+25,72,162.6,Mexican American,married,M
+25,105.5,182.6,Non-Hispanic White,never married,M
+30,103.9,184.3,Non-Hispanic Black,married,M
+25,92.3,188.3,Mexican American,never married,M
+29,90.3,172.7,Non-Hispanic White,married,M
+30,71.9,181.3,Non-Hispanic White,divorced,M
+29,82.8,165.4,Other Hispanic,separated,M
+29,70.4,158.6,Non-Hispanic White,married,F
+27,57.6,149,Mexican American,married,F
+29,70.8,172.4,Non-Hispanic White,divorced,F
+29,82.7,173.3,Non-Hispanic White,living with partner,M
+26,61.3,169.8,Non-Hispanic White,married,F
+27,92,172.9,Non-Hispanic White,married,M
+30,109.1,172.6,Non-Hispanic Black,living with partner,M
+30,89.6,186.6,Non-Hispanic White,living with partner,M
+30,91.6,154.7,Mexican American,married,F
+26,50.2,168.4,Non-Hispanic White,living with partner,F
+30,73.1,175.1,Non-Hispanic White,living with partner,F
+27,66.4,172.9,Mexican American,married,M
+30,83.5,178.3,Non-Hispanic White,never married,M
+29,71,162.9,Other Hispanic,married,F
+30,81.6,186.2,Non-Hispanic White,never married,M
+25,91.5,181.5,Mexican American,living with partner,M
+29,120.4,185.4,Mexican American,never married,M
+25,62,163.7,Mexican American,living with partner,M
+28,67.8,157.1,Other Hispanic,married,F
+25,43.3,154.2,Non-Hispanic White,married,F
+26,108,157.9,Mexican American,married,F
+25,69.8,161,Other Hispanic,never married,F
+30,129.4,181.5,Non-Hispanic Black,married,M
+30,75,177.7,Non-Hispanic White,living with partner,M
+30,101,167.2,Non-Hispanic Black,married,F
+25,72.9,157,Non-Hispanic White,living with partner,F
+25,68.2,175.5,Non-Hispanic White,married,F
+25,71.3,174.6,Non-Hispanic Black,living with partner,M
+28,96.9,184.8,Other,never married,M
+27,154.5,170.3,Non-Hispanic Black,married,F
+28,51.3,156.4,Mexican American,married,F
+26,88.7,180.7,Non-Hispanic Black,living with partner,M
+28,75.9,198.2,Non-Hispanic White,married,M
+28,79.7,185.1,Non-Hispanic White,never married,M
+28,61.3,156.1,Other,divorced,F
+30,86,172.3,Non-Hispanic Black,never married,M
+30,45.4,168.7,Non-Hispanic White,living with partner,F
+29,103.5,175,Non-Hispanic White,divorced,M
+27,50.6,145.9,Mexican American,never married,F
+26,99.3,182.1,Mexican American,never married,M
+26,71.9,166.2,Other,married,F
+25,158.6,169.4,Mexican American,never married,M
+28,92.2,176.4,Non-Hispanic White,never married,M
+30,68.7,164.9,Mexican American,married,F
+25,72.1,170.1,Non-Hispanic White,married,F
+30,116.8,166.5,Non-Hispanic White,married,F
+30,94.3,167.9,Non-Hispanic White,married,F
+27,108.4,189.4,Non-Hispanic White,married,M
+26,105.7,180,Non-Hispanic Black,separated,M
+29,79.2,157.9,Non-Hispanic White,never married,F
+30,66.1,159.8,Mexican American,separated,F
+26,149,170.3,Non-Hispanic White,never married,F
+25,72.2,168.8,Other Hispanic,living with partner,F
+27,72,151.9,Mexican American,separated,F
+30,63,158.4,Non-Hispanic White,never married,F
+26,64,165.7,Non-Hispanic White,married,F
+30,119.4,179.5,Non-Hispanic White,married,M
+25,77.9,174,Other Hispanic,never married,M
+25,55.7,167.5,Non-Hispanic White,separated,F
+25,73.7,162.5,Non-Hispanic White,living with partner,F
+26,67,160.7,Non-Hispanic White,never married,F
+30,85.6,174.8,Non-Hispanic Black,living with partner,M
+25,83.5,179,Mexican American,never married,M
+30,77.7,168.4,Other Hispanic,divorced,M
+30,87.8,170.3,Non-Hispanic White,divorced,M
+30,73.2,173.4,Non-Hispanic White,never married,F
+26,110.5,155.1,Mexican American,married,F
+30,91.5,152.6,Non-Hispanic White,married,F
+29,67.4,169.7,Non-Hispanic White,never married,M
+26,46.1,162.1,Other Hispanic,married,F
+28,70.8,166.1,Mexican American,never married,F
+28,54,173.3,Non-Hispanic Black,never married,F
+27,97.8,162.3,Non-Hispanic Black,married,F
+29,53.5,156.1,Mexican American,married,F
+26,64.8,170.5,Other,never married,M
+30,72.6,158.4,Non-Hispanic White,divorced,F
+28,60.8,152.2,Mexican American,married,F
+27,59.2,158.1,Non-Hispanic White,married,F
+28,98.5,182,Non-Hispanic White,never married,M
+26,75.8,162.3,Non-Hispanic White,never married,F
+27,69.1,173.4,Other,never married,F
+27,59.9,161.8,Non-Hispanic White,married,F
+30,75.2,171.3,Other Hispanic,married,M
+27,66.5,160.4,Non-Hispanic Black,married,F
+27,99.9,175.7,Non-Hispanic White,married,M
+27,57,164.3,Other Hispanic,living with partner,M

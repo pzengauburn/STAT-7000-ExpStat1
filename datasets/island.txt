@@ -1,0 +1,8 @@
+name              area       species
+Cuba              44218      100  
+Hispaniola        29371      108  
+Jamaica           4244       45   
+PuertoRico        3435       53   
+Montserrat        32         16   
+Saba              5          11   
+Redonda           1          7   
